@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Continue button",
+    "description": "Adds a 继续 button to the right side of the message box. One click sends 继续 to the current session, so the assistant keeps working without you typing it. It sends with the ordinary queue delivery mode, so it appends to the running turn or starts the next one; the message is a normal user turn and costs the usual model request. The button hides in a blank session, in a removed session, and when the page may not prompt this session."
+  }
+}
